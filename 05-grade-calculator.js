@@ -16,4 +16,4 @@ function calculateGrade(percentage) {
   }
 }
 
-calculateGrade(82); // Output: Grade: B
+calculateGrade(82); 

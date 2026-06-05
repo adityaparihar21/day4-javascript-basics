@@ -1,4 +1,3 @@
-// Program 3 — Simple Calculator
 
 function simpleCalculator(a, b) {
   console.log("Addition:", a + b);

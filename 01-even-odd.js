@@ -6,5 +6,5 @@ function checkEvenOdd(num) {
   }
 }
 
-checkEvenOdd(7); // Output: 7 is an Odd Number
-checkEvenOdd(10); // Output: 10 is an Even Number
+checkEvenOdd(7);
+checkEvenOdd(10);

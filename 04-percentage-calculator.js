@@ -4,4 +4,4 @@ function calculatePercentage(obtainedMarks, totalMarks) {
   console.log("Percentage: " + percentage + "%");
 }
 
-calculatePercentage(450, 500); // Output: Percentage: 90%
+calculatePercentage(450, 500); 

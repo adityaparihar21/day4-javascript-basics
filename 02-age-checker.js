@@ -1,4 +1,3 @@
-// Program 2 — Age Eligibility Checker
 
 function checkVotingEligibility(age) {
   if (age >= 18) {
